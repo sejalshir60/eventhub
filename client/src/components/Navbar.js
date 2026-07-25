@@ -13,7 +13,7 @@ export default function Navbar() {
     <nav className={`navbar ${isHome ? 'navbar-home' : 'navbar-solid'}`}>
       <div className="container navbar-inner">
         <Link to="/" className="navbar-brand">
-          <span className="brand-icon">🗓️</span> EventHub
+          <span className="brand-icon"></span> EventHub
         </Link>
 
         <div className="navbar-links">

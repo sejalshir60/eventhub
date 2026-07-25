@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 
-const emoji = { technical: '💻', cultural: '🎭', sports: '⚽', academic: '📚', other: '📌' };
+const emoji = { technical: '', cultural: '', sports: '', academic: '', other: '' };
 
 export default function EventCard({ event }) {
   const navigate = useNavigate();
@@ -26,7 +26,7 @@ export default function EventCard({ event }) {
           style={{ width: '100%', height: 165, objectFit: 'cover' }}
         />
       ) : (
-        <div className="event-no-img">{emoji[event.category] || '📌'}</div>
+        <div className="event-no-img">{emoji[event.category] || ''}</div>
       )}
 
       <div className="card-body">
@@ -41,7 +41,7 @@ export default function EventCard({ event }) {
         <div className="event-desc">{event.description}</div>
         <div className="flex-between mt-1">
           <span className={`seats-badge ${seatClass}`}>{seatText}</span>
-          <span className="text-muted">📍 {event.location}</span>
+          <span className="text-muted"> {event.location}</span>
         </div>
       </div>
     </div>

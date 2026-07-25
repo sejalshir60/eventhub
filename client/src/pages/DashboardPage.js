@@ -68,7 +68,7 @@ export default function DashboardPage() {
           <div className="spinner" />
         ) : events.length === 0 ? (
           <div className="empty-state">
-            <div className="icon">📭</div>
+            <div className="icon"></div>
             <p>No events yet.</p>
             <button className="btn btn-primary" style={{ marginTop: '1rem' }} onClick={() => navigate('/events/new')}>
               Create your first event

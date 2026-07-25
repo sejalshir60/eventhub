@@ -190,7 +190,7 @@ a { color: inherit; text-decoration: none; }
 
 /* Footer */
 .footer { background: var(--gray-50); border-top: 1px solid var(--gray-200); padding: 1.5rem 0; }
-.footer-inner { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+.footer-inner { max-width: 1080px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.5rem; }
 .footer-brand { font-weight: 600; font-size: 0.9rem; color: var(--gray-700); }
 .footer-copy { font-size: 0.82rem; color: var(--gray-400); }
 

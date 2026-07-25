@@ -11,7 +11,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="hero">
         <div className="hero-badge">
-          <span className="hero-badge-icon">⚡</span>
+          <span className="hero-badge-icon"></span>
           Never miss a college event again
         </div>
         <h1 className="hero-title">
@@ -36,22 +36,22 @@ export default function HomePage() {
       <section className="stats-section">
         <div className="stats-grid">
           <div className="stat-box">
-            <div className="stat-box-icon">📅</div>
+            <div className="stat-box-icon"></div>
             <div className="stat-box-num">150+</div>
             <div className="stat-box-label">Events Hosted</div>
           </div>
           <div className="stat-box">
-            <div className="stat-box-icon">👥</div>
+            <div className="stat-box-icon"></div>
             <div className="stat-box-num">2,400+</div>
             <div className="stat-box-label">Student RSVPs</div>
           </div>
           <div className="stat-box">
-            <div className="stat-box-icon">🏫</div>
+            <div className="stat-box-icon"></div>
             <div className="stat-box-num">12+</div>
             <div className="stat-box-label">Departments</div>
           </div>
           <div className="stat-box">
-            <div className="stat-box-icon">🎯</div>
+            <div className="stat-box-icon"></div>
             <div className="stat-box-num">98%</div>
             <div className="stat-box-label">Satisfaction Rate</div>
           </div>
@@ -71,7 +71,7 @@ export default function HomePage() {
             <p>Browse technical, cultural, sports, and academic events — all filtered by category.</p>
           </div>
           <div className="feature-card">
-            <div className="feature-icon indigo">🎟️</div>
+            <div className="feature-icon indigo">⚡</div>
             <h3>Instant RSVP</h3>
             <p>Reserve your seat in one click. Real-time seat tracking prevents overbooking.</p>
           </div>
@@ -81,12 +81,12 @@ export default function HomePage() {
             <p>Create and manage events, track attendees, and monitor fill rates — all in one place.</p>
           </div>
           <div className="feature-card">
-            <div className="feature-icon blue">🔐</div>
+            <div className="feature-icon blue">🔒</div>
             <h3>Secure Login</h3>
             <p>JWT-based authentication keeps your account and data safe at all times.</p>
           </div>
           <div className="feature-card">
-            <div className="feature-icon indigo">👤</div>
+            <div className="feature-icon indigo">👥</div>
             <h3>Role-Based Access</h3>
             <p>Students, Organizers, and Admins each get the right tools for their role.</p>
           </div>
@@ -112,7 +112,6 @@ export default function HomePage() {
       {/* Footer */}
       <footer className="footer">
         <div className="footer-inner">
-          <span className="footer-brand">🗓️ EventHub</span>
           <span className="footer-copy">© 2025 EventHub. Built with MERN Stack.</span>
         </div>
       </footer>

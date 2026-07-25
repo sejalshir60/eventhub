@@ -37,7 +37,7 @@ export default function AuthPage() {
     <div className="auth-page">
       <div className="auth-box">
         <div style={{ textAlign: 'center', marginBottom: '1.5rem' }}>
-          <div style={{ fontSize: '2.5rem', marginBottom: '0.5rem' }}>🎉</div>
+          <div style={{ fontSize: '2.5rem', marginBottom: '0.5rem' }}></div>
           <h1 className="auth-title">{mode === 'login' ? 'Welcome back' : 'Join EventHub'}</h1>
           <p className="auth-sub">
             {mode === 'login'

@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import api from '../utils/api';
 
-const emoji = { technical: '💻', cultural: '🎭', sports: '⚽', academic: '📚', other: '📌' };
+
 
 export default function MyRsvpsPage() {
   const [rsvps,   setRsvps]   = useState([]);
@@ -44,7 +44,7 @@ export default function MyRsvpsPage() {
           <div className="spinner" />
         ) : rsvps.length === 0 ? (
           <div className="empty-state">
-            <div className="icon">🎟️</div>
+            <div className="icon"></div>
             <p>You haven't RSVPed to any events yet.</p>
             <button className="btn btn-primary" style={{ marginTop: '1rem' }} onClick={() => navigate('/')}>
               Browse Events
@@ -58,7 +58,7 @@ export default function MyRsvpsPage() {
               return (
                 <div key={_id} className="event-row">
                   <div style={{ fontSize: '2rem', flexShrink: 0 }}>
-                    {emoji[event.category] || '📌'}
+                    {emoji[event.category] }
                   </div>
 
                   <div className="event-row-info">
@@ -70,9 +70,9 @@ export default function MyRsvpsPage() {
                     </div>
                     <div className="event-row-title">{event.title}</div>
                     <div className="event-row-meta">
-                      📅 {new Date(event.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}
-                      &nbsp;•&nbsp; ⏰ {event.time}
-                      &nbsp;•&nbsp; 📍 {event.location}
+                       {new Date(event.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}
+                      &nbsp;•&nbsp;  {event.time}
+                      &nbsp;•&nbsp;  {event.location}
                     </div>
                     <div className="text-muted" style={{ marginTop: 2 }}>
                       Registered on {new Date(createdAt).toLocaleDateString('en-IN')}

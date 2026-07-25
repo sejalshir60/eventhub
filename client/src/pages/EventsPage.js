@@ -44,7 +44,7 @@ export default function EventsPage() {
           <div className="spinner" />
         ) : events.length === 0 ? (
           <div className="empty-state">
-            <div className="icon">📭</div>
+            <div className="icon"></div>
             <p>No events found in this category</p>
           </div>
         ) : (

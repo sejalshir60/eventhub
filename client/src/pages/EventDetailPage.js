@@ -4,7 +4,7 @@ import { toast } from 'react-toastify';
 import api from '../utils/api';
 import { useAuth } from '../context/AuthContext';
 
-const emoji = { technical: '💻', cultural: '🎭', sports: '⚽', academic: '📚', other: '📌' };
+const emoji = { technical: '', cultural: '', sports: '', academic: '', other: '' };
 
 export default function EventDetailPage() {
   const { id } = useParams();
@@ -40,7 +40,7 @@ export default function EventDetailPage() {
         toast.success('RSVP cancelled');
       } else {
         await api.post(`/rsvps/${id}`);
-        toast.success('RSVP confirmed! 🎉');
+        toast.success('RSVP confirmed! ');
       }
       fetchData();
     } catch (err) {
@@ -90,7 +90,7 @@ export default function EventDetailPage() {
               display: 'flex', alignItems: 'center',
               justifyContent: 'center', fontSize: '4.5rem'
             }}>
-              {emoji[event.category] || '📌'}
+              {emoji[event.category] || ''}
             </div>
           )}
 
@@ -108,8 +108,8 @@ export default function EventDetailPage() {
             </h1>
 
             <div style={{ display: 'flex', gap: '1.5rem', fontSize: '0.9rem', color: 'var(--gray-500)', marginBottom: '1rem', flexWrap: 'wrap' }}>
-              <span>📍 {event.location}</span>
-              <span>👤 Organized by <strong style={{ color: 'var(--gray-700)' }}>{event.organizer?.name}</strong></span>
+              <span> {event.location}</span>
+              <span> Organized by <strong style={{ color: 'var(--gray-700)' }}>{event.organizer?.name}</strong></span>
             </div>
 
             <p style={{ color: 'var(--gray-500)', lineHeight: 1.75, marginBottom: '0.5rem' }}>
@@ -142,17 +142,17 @@ export default function EventDetailPage() {
                   onClick={handleRsvp}
                   disabled={rsvpLoad || (!hasRsvp && event.availableSeats === 0)}
                 >
-                  {rsvpLoad ? '...' : hasRsvp ? '✕ Cancel RSVP' : '✓ RSVP Now'}
+                  {rsvpLoad ? '...' : hasRsvp ? ' Cancel RSVP' : ' RSVP Now'}
                 </button>
               )}
 
               {canManage && (
                 <>
                   <button className="btn btn-outline" onClick={() => navigate(`/events/${id}/edit`)}>
-                    ✏️ Edit
+                     Edit
                   </button>
                   <button className="btn btn-danger" onClick={handleDelete}>
-                    🗑️ Delete
+                     Delete
                   </button>
                 </>
               )}
