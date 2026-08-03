@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 node_modules/
 .env
 .DS_Store
 build/
 *.log
+=======
+.DS_Store
+build/
+*.log
+node_modules/
+.env
+>>>>>>> ecd01657b5253b53966327f81608d8818af43162

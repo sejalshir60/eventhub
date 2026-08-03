@@ -129,8 +129,11 @@ No `.env` needed for the frontend — it proxies API calls to `localhost:5000` a
 
 ---
 
+<<<<<<< HEAD
 ## Resume Description
 
 > **EventHub** — Full-Stack MERN Web Application  
 > Built a college event management platform with JWT authentication, role-based access control (Student / Organizer / Admin), real-time RSVP with seat tracking, and an organizer dashboard. Deployed backend on Render and frontend on Vercel.  
 > **Stack:** MongoDB · Express.js · React.js · Node.js · JWT · REST API
+=======
+>>>>>>> ecd01657b5253b53966327f81608d8818af43162
